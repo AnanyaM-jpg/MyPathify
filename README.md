@@ -1,0 +1,2 @@
+# mypathify V10 private showcase
+Keep repository private. Publish only public. Set DEMO_PASSWORD (20+ random ASCII characters, no colon or spaces) and APP_ORIGIN (exact HTTPS URL) in Netlify environment variables for Functions. Use viewer as username. No analytics or response storage. Only sample data until expert validation and approvals. Hosted responses are processed by Netlify; infrastructure logs may exist. Do not expose netlify/lib or commit credentials.
